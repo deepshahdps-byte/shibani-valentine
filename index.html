@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Shibani ❤️</title>
+<style>
+body {
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:Arial;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+max-width:350px;
+}
+
+h1{color:#ff4d6d;}
+p{font-size:18px;}
+
+button{
+background:#ff4d6d;
+color:white;
+border:none;
+padding:12px 25px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+}
+
+.heart{
+position:absolute;
+color:white;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>Shibani 💖</h1>
+<p>
+From the moment you came into my life,  
+everything became brighter.
+
+You make my heart smile every single day.
+
+Deep has only one question for you…
+</p>
+
+<h2>Will you be my Valentine? 🌹</h2>
+
+<button onclick="yes()">YES ❤️</button>
+
+<p id="reply"></p>
+</div>
+
+<script>
+function yes(){
+document.getElementById("reply").innerHTML =
+"YAY!!! 💕 I love you Shibani 😘<br>Forever yours,<br>Deep ❤️";
+}
+
+for(let i=0;i<25;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=3+Math.random()*3+"s";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
